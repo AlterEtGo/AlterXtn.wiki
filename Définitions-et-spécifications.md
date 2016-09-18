@@ -6,7 +6,7 @@
 
 > Interface Utiliseur
 
-***UI*** désigne l'ensemble des éléments à disposition d'un utilisateur pour envoyer des commandes à l'[API](#api) et  consulter l'état du domain model.
+***UI*** désigne l'ensemble des éléments à disposition d'un utilisateur pour lui permettre d'envoyer des commandes à l'[API](#api) et  de consulter l'état du [domain model](domainModel).
 
 Sur ce projet, la ***UI*** sera de type **web responsive**, indépendamment de l'OS et du navigateur de l'utilisateur, à l'exception de IE pour lequel ce projet n'aura pas à être optimisé.
 
@@ -304,7 +304,7 @@ Un *Aggregate Root* peut et doit refuser d'exécuter une [Command](#commands) si
 - Dans ce cas, il doit se contenter d'émettre  une `\Exception`:
 
 
-**Il est recommandé [au responsable de la UI](#ui) d'effectuer un maximum de vérification en amont pour que les commandes arrivant aux aggrégats aient une probabilité minimale d'être rejetée. Ce pré-requis devrait être facilité que les informations sont pushés sur la [UI](#ui)**
+**Il est recommandé [au responsable de la UI](#ui) d'effectuer un maximum de vérification en amont pour que les commandes arrivant aux aggrégats aient une probabilité minimale d'être rejetée. Ce pré-requis devrait être facilité par le fait que les informations sont pushés sur la [UI](#ui) par les [denormalizers](#denorm)**
 
 
 
