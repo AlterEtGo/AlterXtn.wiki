@@ -1,3 +1,5 @@
-Welcome to the AlterXtn wiki!
+AlterXtn est le nom de projet de la refonte de notre système de gestion.
 
-[Définitions et spécifications](https://github.com/AlterEtGo/AlterXtn/wiki/D%C3%A9finitions-et-sp%C3%A9cifications)
+Le wiki comporte les entrées suivantes :
+
+* [Définitions et spécifications](https://github.com/AlterEtGo/AlterXtn/wiki/D%C3%A9finitions-et-sp%C3%A9cifications)
