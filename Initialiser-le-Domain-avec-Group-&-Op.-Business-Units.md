@@ -1,7 +1,7 @@
 
 > *Tout le code source présent dans ce document n'est que du pseudo-code et en aucun cas une spécification technique. Il est à considérer comme l'expression schématisée du besoin fonctionnel.* 
 
-#User Story 1 - initialiser le Domain
+#Initialiser le Domain
 
 ##En tant qu'administrateur technique, je dois pouvoir ordonner au DomainModel de s'initialiser.
 
