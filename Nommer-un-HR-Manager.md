@@ -14,7 +14,7 @@
 
 #### Autonomous component
 
-Cette commande doit être traité par un aggrégat du composant autonome `./AlterEtGoGroup/HumanRessources/EmployeesCatalog/EmployeesCatalogComponent`
+`./AlterEtGoGroup/HumanRessources/EmployeesCatalog/EmployeesCatalogComponent`
 
 
 #### Aggregate
@@ -42,7 +42,7 @@ L'évènement `DomainModelInitialized` sera intercepté par les process managers
 - ./DomainModel/AlterEtGoGroup/HumanRessources/Leaves/LeavesComponent
 - ./DomainModel/AlterEtGoGroup/HumanRessources/Evaluations/EvaluationsComponent
 
-#### Denormalizers and Read model
+## Denormalizers and Read model
 
 *Pas de sujets sur le moment*
 
