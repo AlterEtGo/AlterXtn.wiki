@@ -1,3 +1,5 @@
+#Cahier des charges
+## Vocabulaire
 
 
 
@@ -6,7 +8,7 @@
 
 > Interface Utiliseur
 
-***UI*** désigne l'ensemble des éléments à disposition d'un utilisateur pour lui permettre d'envoyer des commandes à l'[API](#api) et  de consulter l'état du [domain model](domainModel).
+***UI*** désigne l'ensemble des éléments à disposition d'un utilisateur pour envoyer des commandes à l'[API](#api) et  consulter l'état du domain model.
 
 Sur ce projet, la ***UI*** sera de type **web responsive**, indépendamment de l'OS et du navigateur de l'utilisateur, à l'exception de IE pour lequel ce projet n'aura pas à être optimisé.
 
@@ -19,6 +21,8 @@ La ***UI*** doit refléter en temps quasi-réel l'état du [Domain Model](#domai
 La ***UI*** doit disposer de sa propre base de donnée, indépendante de l'[API](#api), que l'on appellera [Read Model](#readModel).
 
 Si la ***UI*** ne dispose d'aucune connexion internet, elle doit être en mesure de continuer les traitements et de se synchroniser par la suite, dès lors que la connexion est revenue, et éventuellement informé l'utilisateur des commandes que l'[API](#api) aura rejeté.
+
+**La UI sera le seul utilisateur de l'API.**
 
 ------------------------------------------------------------------
 
@@ -51,7 +55,7 @@ Si la ***UI*** ne dispose d'aucune connexion internet, elle doit être en mesure
 	- il est recommandé à l'[infrastructure technique](#infra) de décorer le `MessageBus` en `TransactionalMessageBus` pour que ce dernier gère automatiquement la persistence des [évènements](#events) à chaque transaction.
 - Le code source de type **Helpers** :
 	- ex. `Serializers`, `Validators`, `Tokenizers`, `ServiceContainers`, etc..
-- Le code source nécessaire pour **authentifier les utilisateurs**
+- Le code source nécessaire pour **authentifier la UI**
 - le code source permettant de **persister les messages** émanant du [Domain Model](#domainModel)  :
 	- dans une base de données, relationnelle ou pas
 	- avec ou sans librairie d'ObjectMapping
@@ -304,7 +308,7 @@ Un *Aggregate Root* peut et doit refuser d'exécuter une [Command](#commands) si
 - Dans ce cas, il doit se contenter d'émettre  une `\Exception`:
 
 
-**Il est recommandé [au responsable de la UI](#ui) d'effectuer un maximum de vérification en amont pour que les commandes arrivant aux aggrégats aient une probabilité minimale d'être rejetée. Ce pré-requis devrait être facilité par le fait que les informations sont pushés sur la [UI](#ui) par les [denormalizers](#denorm)**
+**Il est recommandé [au responsable de la UI](#ui) d'effectuer un maximum de vérification en amont pour que les commandes arrivant aux aggrégats aient une probabilité minimale d'être rejetée. Ce pré-requis devrait être facilité que les informations sont pushés sur la [UI](#ui)**
 
 
 
