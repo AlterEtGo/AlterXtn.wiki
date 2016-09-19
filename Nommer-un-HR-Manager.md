@@ -5,7 +5,7 @@
 
 ##En tant que Président du Groupe Alter&Go, je dois pouvoir nommer un nouveau HR Director
 
-###`PresidentNominateNewHRDirectorCommand `
+###`NominateNewHRDirectorCommand `
 
 `NominateNewHRDirectorCommand($employeeId, $array employeesVerboseDetails = null)`
 
