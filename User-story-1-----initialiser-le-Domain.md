@@ -5,9 +5,9 @@
 
 ##En tant qu'administrateur technique, je dois pouvoir ordonner au DomainModel de s'initialiser.
 
-###`InitializeDomainModelCommand `
+###`InitializeBusinessUnitsCommand `
 
-    IntializeDomainModelCommand (array $president, array $OperationalBusinessUnits, array $HumanRessourcesDirector = null, array $FinancesDirector)
+    IntializeDomainModelCommand (array $president, array $OperationalBusinessUnits)
 
 Détails des éléments de la commande :
     
@@ -24,7 +24,7 @@ Détails des éléments de la commande :
     									"businessUnitId"	=>	)
     
     
-    	$president <=> $HumanRessourcesDirector <=>  $FinancesDirector <=> $BU_President
+    $president <=>  $BU_President
 
 ## From Command to Event
 
@@ -46,7 +46,7 @@ Le commandHandler refusera la command si la command est incomplète ou malformé
 
 ##### Si l'aggregate accepte la commande :
 
-Un évènement `DomainModelInitialized(array $president, array $OperationalBusinessUnits, array $HumanRessourcesDirector = null, array $FinancesDirector)` sera émis.
+Un évènement `BusinessUnitsInitialized(array $president, array $OperationalBusinessUnits)` sera émis.
 
     
 ## Processing and denormalizing the event   
