@@ -44,7 +44,7 @@ L'évènement `DomainModelInitialized` sera intercepté par les process managers
 
 ## Denormalizers and Read model
 
-*Pas de sujets sur le moment*
+*Pas de sujets pour le moment*
 
 
 ##UI
