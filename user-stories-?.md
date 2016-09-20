@@ -13,12 +13,12 @@
 ####En tant que Président d'Alter&Go Groupe et Président de BU ,  je suis automatiquement un Contract Manager.
 
 ##En tant que Contract Manager, je doit pouvoir :
-
+ 
 - nommer d'autres Contract Manager
 - ouvrir une proposition de contrat client dans n'importe quelle BU
 - prévoir de facturer mensuellement par le biais de cette proposition de contrat client :
 	- une prestation honoraire
-	- une marge sur prestation outsourcée
+	- un livrable outsourcé
 	- un produit
 - ajuster la probabilité de signature de cette proposition
 - informer le système que la proposition de contrat a été acceptée par le client
