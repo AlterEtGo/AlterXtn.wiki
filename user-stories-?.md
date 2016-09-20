@@ -13,7 +13,7 @@
 ####En tant que Président d'Alter&Go Groupe et Président de BU ,  je suis automatiquement un Contract Manager.
 
 ##En tant que Contract Manager, je doit pouvoir :
- 
+
 - nommer d'autres Contract Manager
 - ouvrir une proposition de contrat client dans n'importe quelle BU
 - prévoir de facturer mensuellement par le biais de cette proposition de contrat client :
@@ -30,6 +30,7 @@
 - définir le prix de vente journalier d'une ressource sur un projet honoraire
 - prévoir la facturation prévisionnelle d'une ressource sur un projet honoraire au mois le mois, aec un de gré de granularité de 0.25 jours
 - prévoir la charge de travail prévisionnelle d'une ressource sur un projet honoraire au mois le mois, avec un degré de granularité de 0.25 jours
+- amender le contrat pour en modifier le budget global, le prix de vente d'une ressource sur projet honoraire, le prix de vente d'un livrable outsourcé, le prix de vente et/ou la quantité de produits du contrats
 
 
 ###En tant que Contract Manager, je ne dois pas pouvoir :
@@ -38,6 +39,7 @@
 - facturer autre chose qu'un contrat
 - facturer un contrat si la proposition n'a pas été acceptée
 - envoyer mensuellement mes décisions de facturation client d'un contrat et de ses composants au Finances Director sans y avoir joint les consignes comptable
+- modifier le prix de vente d'une ressource sur projet honoraire dès lors que la proposition de contrat a été acceptée ou que le contrat n'ait été amendé
 
 
 
@@ -52,6 +54,7 @@
 - structurer la globalité de l'effectif en arborescence hiérarchique et y déléguer la responsabilité de la prise de décisions sur demande d'absences
 - avoir autorité sur les évaluations 
 - structurer la globalité de l'effectif en arborescence hiérarchique et y déléguer la responsabilité de la prise de décisions sur évaluations
+- affecter un salarié aux effectifs des ressources de sa BU
 
 ##En tant que Salarié, je dois pouvoir :
 
