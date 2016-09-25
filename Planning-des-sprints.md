@@ -18,6 +18,7 @@
 ### du 07/10 au 14/10
 
 > **En tant que Président d'Alter&Go Groupe et Président de BU ,  je suis automatiquement un Contract Manager**
+
 > **En tant que Contract Manager, je doit pouvoir :**
 >- ouvrir une proposition de contrat client dans n'importe quelle BU
 >- avoir l'autorité exclusive des informations de mon contrat
