@@ -41,3 +41,20 @@
 > - ajouter un salarié aux effectifs d'une BU
 > - sortir un salarié des effectifs d'une BU
 > - affecter un salarié aux effectifs des ressources de sa BU
+
+##Sprint 3
+###du 14/10 au 21/10
+
+>**En tant que Contract Manager, je doit pouvoir :**
+>- prévoir de facturer mensuellement par le biais de cette proposition de contrat client :
+>    - une prestation honoraire
+>    - un livrable outsourcé
+>    - un produit
+>- affecter des ressources à la production d'un projet honoraire
+>- définir le prix de vente journalier d'une ressource sur un projet honoraire
+>- prévoir la facturation prévisionnelle d'une ressource sur un projet honoraire au mois le mois, aec un de gré de granularité de 0.25 jours
+>**En tant que Contract Manager, je ne dois pas pouvoir :**
+>- ouvrir un contrat qui ne vendrait pas de projet honoraire
+>- facturer un contrat si la proposition n'a pas été acceptée
+>- modifier le prix de vente d'une ressource sur projet honoraire dès lors que le contrat a déjà été facturé
+
