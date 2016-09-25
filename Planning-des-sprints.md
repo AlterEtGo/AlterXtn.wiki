@@ -4,5 +4,5 @@
 
 ####Mettre en place l'infrastructure et initialiser le système
 
-##### Objectif agile : lorsque l'administrateur système envoie la Command "InitializeDomain", une application est disponibe.
+##### Résultat attendu : lorsque l'administrateur système envoie la Command "InitializeDomain", une application est disponible et le Président peut s'y connecter.
 
