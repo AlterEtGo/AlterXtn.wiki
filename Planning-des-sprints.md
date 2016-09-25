@@ -5,7 +5,7 @@
 ####Mettre en place l'infrastructure et initialiser le système
 
 ##### Résultat attendu : 
-> lorsque l'administrateur système envoie la Command "InitializeDomain", une application est disponible avec toutes ses BU 
+> Lorsque l'administrateur système envoie la Command "InitializeDomain", une application est disponible avec toutes ses BU 
 
 > Le Président du Groupe ainsi que les présidents de BU peuvent s'y connecter.
 
