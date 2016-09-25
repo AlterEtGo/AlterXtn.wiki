@@ -19,9 +19,29 @@
 > **En tant que Président d'Alter&Go Groupe et Président de BU ,  je suis automatiquement un Contract Manager**
 
 > **En tant que Contract Manager, je doit pouvoir :**
->- ouvrir une proposition de contrat client dans n'importe quelle BU
+>- ouvrir un brouillon de contrat client dans n'importe quelle BU
+>- 
 >- avoir l'autorité exclusive des informations de mon contrat
 >- affecter des ressources à la production d'un projet honoraire
 >- définir le prix de vente journalier d'une ressource sur un projet honoraire
->- amender le contrat pour en modifier le budget global, le prix de vente d'une ressource sur projet honoraire, le prix de vente d'un livrable outsourcé, le prix de vente et/ou la quantité de produits du contrats
+>- 
 
+> **En tant que Président d'Alter&Go Groupe et Président de BU ,  je suis automatiquement un Contract Manager.**
+
+> **En tant que Contract Manager, je dois pouvoir :**
+>- Manager le cycle de vie d’un contrat :
+>	-	Brouillon ouvert
+>	-	Proposition envoyée
+>	-	Probabilité d’acceptation du contrat ré-évaluée
+>	-	Budget du contrat réajusté
+>	-	Contrat perdu / annulé / abandonné / archivé / supprimé / clôturé
+>	-	Contrat vendu
+>	-	Contrat facturé
+>	-	Contrat amendé
+>	-	Co-vendeur renseigné / corrigé
+>	-       Détails verbeux corrigés
+> - avoir l'autorité exclusive sur mon contrat
+> - affecter des ressources à la production d'un projet honoraire
+>- définir le prix de vente journalier d'une ressource sur un projet honoraire
+
+> **En tant que Président d'Alter&Go Groupe et Président de BU, je dois pouvoir remplacer un Directeur Contrat sur un contrat**
