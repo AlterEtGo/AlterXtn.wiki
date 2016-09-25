@@ -1,7 +1,7 @@
 
 > *Tout le code source présent dans ce document n'est que du pseudo-code et en aucun cas une spécification technique. Il est à considérer comme l'expression schématisée du besoin fonctionnel.* 
 
-#User Story 2 - nommer un HR Manager
+#Nommer un HR Manager
 
 ##En tant que Président du Groupe Alter&Go, je dois pouvoir nommer un nouveau HR Manager
 
