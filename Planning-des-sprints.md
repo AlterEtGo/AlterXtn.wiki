@@ -13,8 +13,7 @@
 
 > Le Président du Groupe peut nommer un HR Manager
 
-## [Sprint 2 : ](https://github.com/AlterEtGo/AlterXtn/wiki/Sprint-2)
-
+## Sprint 2 : 
 ### du 07/10 au 14/10
 
 > **En tant que Président d'Alter&Go Groupe et Président de BU ,  je suis automatiquement un Contract Manager**
