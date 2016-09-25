@@ -49,7 +49,6 @@
 >- prévoir de facturer mensuellement par le biais de cette proposition de contrat client :
 >    - une prestation honoraire
 >    - un livrable outsourcé
->    - un produit
 >- affecter des ressources à la production d'un projet honoraire
 >- définir le prix de vente journalier d'une ressource sur un projet honoraire
 >- prévoir la facturation prévisionnelle d'une ressource sur un projet honoraire au mois le mois, aec un de gré de granularité de 0.25 jours
