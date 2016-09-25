@@ -53,6 +53,7 @@
 >- affecter des ressources à la production d'un projet honoraire
 >- définir le prix de vente journalier d'une ressource sur un projet honoraire
 >- prévoir la facturation prévisionnelle d'une ressource sur un projet honoraire au mois le mois, aec un de gré de granularité de 0.25 jours
+
 >**En tant que Contract Manager, je ne dois pas pouvoir :**
 >- ouvrir un contrat qui ne vendrait pas de projet honoraire
 >- facturer un contrat si la proposition n'a pas été acceptée
