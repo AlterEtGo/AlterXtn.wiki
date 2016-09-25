@@ -16,15 +16,6 @@
 ## Sprint 2 : 
 ### du 07/10 au 14/10
 
-> **En tant que Président d'Alter&Go Groupe et Président de BU ,  je suis automatiquement un Contract Manager**
-
-> **En tant que Contract Manager, je doit pouvoir :**
->- ouvrir un brouillon de contrat client dans n'importe quelle BU
->- 
->- avoir l'autorité exclusive des informations de mon contrat
->- affecter des ressources à la production d'un projet honoraire
->- définir le prix de vente journalier d'une ressource sur un projet honoraire
->- 
 
 > **En tant que Président d'Alter&Go Groupe et Président de BU ,  je suis automatiquement un Contract Manager.**
 
