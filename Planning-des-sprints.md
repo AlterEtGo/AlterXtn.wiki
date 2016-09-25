@@ -36,3 +36,8 @@
 >- définir le prix de vente journalier d'une ressource sur un projet honoraire
 
 > **En tant que Président d'Alter&Go Groupe et Président de BU, je dois pouvoir remplacer un Directeur Contrat sur un contrat**
+
+> **En tant que HR Manager je dois pouvoir :**
+> - ajouter un salarié aux effectifs d'une BU
+> - sortir un salarié des effectifs d'une BU
+> - affecter un salarié aux effectifs des ressources de sa BU
