@@ -4,5 +4,6 @@
 
 ####Mettre en place l'infrastructure et initialiser le système
 
-##### Résultat attendu : lorsque l'administrateur système envoie la Command "InitializeDomain", une application est disponible et le Président peut s'y connecter.
+##### Résultat attendu : 
+> lorsque l'administrateur système envoie la Command "InitializeDomain", une application est disponible et le Président peut s'y connecter.
 
