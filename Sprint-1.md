@@ -3,6 +3,7 @@
 - mettre en place [l'infrastructure technique](https://github.com/AlterEtGo/AlterXtn/wiki/D%C3%A9finitions-et-sp%C3%A9cifications#infrastructure-technique)
 - traiter la commande [InitializeDomain](https://github.com/AlterEtGo/AlterXtn/wiki/Initialiser-le-Domain-avec-Group-&-Op.-Business-Units)
 - traiter la commande [PresidentNominateHRManager](https://github.com/AlterEtGo/AlterXtn/wiki/PresidentNominateHRManager)
+- implémenter `AbstractDomainEvent` et `AbstractAggregateRoot`
 
 
 ## Equipe JS ( AngularJS + firebaseDB)
