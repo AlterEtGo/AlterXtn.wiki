@@ -5,11 +5,13 @@
 ####Mettre en place l'infrastructure et initialiser le système
 
 ##### Résultat attendu : 
-> lorsque l'administrateur système envoie la Command "InitializeDomain", une application est disponible avec toutes ses BU et le Président du Groupe ainsi que les présidents de BU peuvent s'y connecter.
+> lorsque l'administrateur système envoie la Command "InitializeDomain", une application est disponible avec toutes ses BU 
 
-> ils peuvent visualiser une liste fictive de clients, de collaborateurs, de contrats, de partenaires.
+> Le Président du Groupe ainsi que les présidents de BU peuvent s'y connecter.
 
-> le Président du Groupe peut nommer un HR Manager
+> Ils peuvent visualiser une liste fictive de clients, de collaborateurs, de contrats, de partenaires.
+
+> Le Président du Groupe peut nommer un HR Manager
 
 ## [Sprint 2 : ](https://github.com/AlterEtGo/AlterXtn/wiki/Sprint-2)
 
