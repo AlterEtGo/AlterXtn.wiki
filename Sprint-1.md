@@ -29,6 +29,7 @@
 - view CustomersList
 - view PartnersList
 - form NominateHRManager
+
 ## Equipe Créa
 - Finalisation de la navigation générale proposée en sprint0 avec approche par typologie d'utilisateur
 - Proposer des solutions sur Leaves, CRA (compte rendu d'activité, ex. feuille de temps)
