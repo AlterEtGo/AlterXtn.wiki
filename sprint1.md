@@ -1,3 +1,5 @@
+## Côté API :
+
 * Faire en sorte que le DomainModel soit dans les vendors (namespace Alterxtn, une entrée par autonomous component)
 * Faire en sorte que les controllers de AppBundle n'accepte que les requêtes `POST `et donc aucune requete de type `GET`, `PATCH`, `PUT `ou `DELETE`
 * Mettre en place l'authentification par token dans AppBundle pour que l'API puisse authentifier la UI: 
@@ -7,3 +9,9 @@
     * à ce sujet je vous recommande chaudement la lecture de [cet article traitant de HMAC](http://restcookbook.com/Basics/loggingin/) (sans tenir compte des parties OAuth et OAuth2). A noter toutefois que nous n'utiliserons pas de timestamp dans le digest, le nonce devant suffir à nous prévenir des replay attacks.
 * [**Compléter Alterxn\Core**](https://github.com/AlterEtGo/AlterXtn/wiki/Finaliser-Alterxtn%5CCore) avec notamment la mise en place du mécanisme de persistance du Write Model.
   * Tester sur le POC en vérifiant que l'erreur est bien déclenchée si on cherche à initialiser le système 2 fois (il faudra donc utiliser la méthode `ReconstituteFromHistory()`).
+
+## Côté UI :
+
+* Mettre en place l'authentification des utilisateurs par login / password et stocker un objet User (au choix, dans le RootScope ou le Local Storage ou le Session Storage du navigateur) 
+* Toutes les routes héritant de l'abstract state Authorized doivent rediriger vers anonymous.login si l'utilisateur n'est pas authentifier :
+  * pour ce faire, on utilisera l'attribut resolve de l'abstract state Authorized pour vérifier que l'objet user est bien présent
