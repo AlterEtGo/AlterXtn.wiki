@@ -24,7 +24,7 @@ Je vous recommande chaudement de lire [*la doc UuidFactoryInterface de ramsey/uu
 > Toutefois, hormi étendre l'implémentation abstraite, ces classes seront probablement vides, leur seul intérêt étant de typeHinté les Id.
 
 [**Plus d'infos avec exemples ici**](http://buttercup-php.github.io/protects/01-IdentifiesAggregate.html)
-[*A lire également, la doc UuidFactoryInterface de ramsey/uuid*](http://docs.benramsey.com/ramsey-uuid/3.0/class-Ramsey.Uuid.UuidFactoryInterface.html)
+
 
 
 ## Mettre en place la persistence du Write Model
