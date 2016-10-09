@@ -4,7 +4,11 @@
 
 #Alterxtn\Core 
 
-Créer l'interface `IAggregateRootId `et son implémentation abstraite `AggregateRootId extends ramsey/uuid`
+## AggregatesId
+
+Créer l' `interface IAggregateRootId` (qu'on pourra également nommer `IdentifiesAggregate`)et son implémentation abstraite `AggregateRootId extends ramsey/uuid`
+
+Plus d'infos avec exemples [**ici**](http://buttercup-php.github.io/protects/01-IdentifiesAggregate.html)
 
 
 
