@@ -26,8 +26,31 @@ les fonctions `generate()` et `fromString` s'appuieront sur `Uuid::uuid4()` de [
 
 
 ## Mettre en place la persistence du Write Model
-### Base de données
-comme déjà souvent évoqué ensemble, nous aurons 2 tables :
+### Bases de données
+
+Il y a une base de données par autonomous component.
+
+Comme déjà souvent évoqué ensemble, chaque base de données comprendra 2 tables :
 * la table Aggregates (#id, UUID, aggregateName, currentVersion)
-* la table Events (fk_id_Aggregates, serializedEvent
+* la table Events (fk_id_Aggregates, serializedEvent)
+
+### EventStore
+
+**créer l' `interface EventStore` et son implémentation concrète `DoctrineORMEventStore` qui sera déclaré comme service avec constructor injection de DoctrineOrm.
+
+    interface EventStore
+    {
+      public function commit(IDomainEvents $events);
+      public function getAggregateHistoryFor(IdentifiesAggregate $id);
+    }
+
+### AggregateRepository
+
+**créer l' `interface IAggregateRepository` et son implémentation abstraite `AggregateRepository` qui sera déclaré comme service, avec constructor injection du  `DoctrineORMEventStore` 
+
+    interface IAggregateRepository
+    {
+      public function commit(IDomainEvents $events);
+      public function getAggregateHistoryFor(IdentifiesAggregate $id);
+    }
 
