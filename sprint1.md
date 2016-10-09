@@ -66,3 +66,8 @@ Par ailleurs, il faudra également modifier la méthode `apply($event)` de ce me
 > Il y a un Repository concret par type d'aggrégat. 
 
 > Nous aurons donc, par exemple, `EmployeeRepository extends AggregateRepository`
+
+### Transactional EventBus
+
+On décorera le `EventBus` en lui injectant le bon repository (par setter injection effectués dans les commandHandlers).
+Pour éviter d'avoir à répéter cette partie du code, nous pourrons créer un abstract CommandHandler par composant autonome.
