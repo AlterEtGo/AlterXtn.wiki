@@ -16,7 +16,8 @@
     public static function generate();
 
 les fonctions `generate()` et `fromString` s'appuieront sur `Uuid::uuid4()` de [ramsey/uuid](https://github.com/ramsey/uuid)
-[*A lire également, la doc UuidFactoryInterface de ramsey/uuid*](http://docs.benramsey.com/ramsey-uuid/3.0/class-Ramsey.Uuid.UuidFactoryInterface.html)
+
+Je vous recommande chaudement de lire [*la doc UuidFactoryInterface de ramsey/uuid*](http://docs.benramsey.com/ramsey-uuid/3.0/class-Ramsey.Uuid.UuidFactoryInterface.html)
 
 > Tous les aggregats disposeront d'un valueObjet qui étendra l'implémentation abstraite de `AggregateRootId`.
 > Ex. `ÈmployeeId extends AggregateRootId`
