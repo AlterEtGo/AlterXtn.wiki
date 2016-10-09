@@ -14,4 +14,4 @@
 
 * Mettre en place l'authentification des utilisateurs par login / password et stocker un objet `Auth`(au choix, dans le RootScope ou le Local Storage ou le Session Storage du navigateur), cet objet `Auth` étant décrit [ici dans la doc Firebase](https://firebase.google.com/docs/auth/android/manage-users)
 * Toutes les routes héritant de l'abstract state Authorized doivent rediriger vers anonymous.login si l'utilisateur n'est pas authentifier :
-  * pour ce faire, on utilisera l'attribut resolve de l'abstract state Authorized pour vérifier que l'objet user est bien présent
+  * pour ce faire, on utilisera l'attribut `resolve ` de l'abstract state Authorized pour vérifier que l'objet user est bien présent
