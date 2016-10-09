@@ -20,7 +20,7 @@ la fonction `generate()` s'appuiera sur `Uuid::uuid4()` de [ramsey/uuid](https:/
 > Tous les aggregats disposeront d'un valueObjet qui étendra l'implémentation abstraite de `AggregateRootId`.
 > Ex. `ÈmployeeId extends AggregateRootId`
 
-Plus d'infos avec exemples [**ici**](http://buttercup-php.github.io/protects/01-IdentifiesAggregate.html)
+[**Plus d'infos avec exemples ici**](http://buttercup-php.github.io/protects/01-IdentifiesAggregate.html)
 
 
 
