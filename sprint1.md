@@ -4,9 +4,9 @@
 
 #Alterxtn\Core 
 
-## AggregatesId
+## Mettre en place le mécanisme d'identifiation des aggrégats
 
-Créer l' `interface IdentifiesAggregate` et son implémentation abstraite `AggregateRootId extends ramsey/uuid`
+**Créer l' `interface IdentifiesAggregate` et son implémentation abstraite `AggregateRootId extends ramsey/uuid`**
 
     interface IdentifiesAggregate
     
@@ -15,13 +15,19 @@ Créer l' `interface IdentifiesAggregate` et son implémentation abstraite `Aggr
     public function equals(IdentifiesAggregate $other);
     public static function generate();
 
-la fonction `generate()` s'appuiera sur `Uuid::uuid4()` de [ramsey/uuid](https://github.com/ramsey/uuid)
+les fonctions `generate()` et `fromString` s'appuieront sur `Uuid::uuid4()` de [ramsey/uuid](https://github.com/ramsey/uuid)
+[*A lire également, la doc UuidFactoryInterface de ramsey/uuid*](http://docs.benramsey.com/ramsey-uuid/3.0/class-Ramsey.Uuid.UuidFactoryInterface.html)
 
 > Tous les aggregats disposeront d'un valueObjet qui étendra l'implémentation abstraite de `AggregateRootId`.
 > Ex. `ÈmployeeId extends AggregateRootId`
 
 [**Plus d'infos avec exemples ici**](http://buttercup-php.github.io/protects/01-IdentifiesAggregate.html)
+[*A lire également, la doc UuidFactoryInterface de ramsey/uuid*](http://docs.benramsey.com/ramsey-uuid/3.0/class-Ramsey.Uuid.UuidFactoryInterface.html)
 
 
-
+## Mettre en place la persistence du Write Model
+### Base de données
+comme déjà souvent évoqué ensemble, nous aurons 2 tables :
+* la table Aggregates (#id, UUID, aggregateName, currentVersion)
+* la table Events (fk_id_Aggregates, serializedEvent
 
