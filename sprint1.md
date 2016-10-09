@@ -40,17 +40,29 @@ Comme déjà souvent évoqué ensemble, chaque base de données comprendra 2 tab
 
     interface EventStore
     {
-      public function commit(IDomainEvents $events);
+      public function commit(IDomainEvent $event);
       public function getAggregateHistoryFor(IdentifiesAggregate $id);
     }
 
 ### AggregateRepository
 
-**créer l' `interface IAggregateRepository` et son implémentation abstraite `AggregateRepository` qui sera déclaré comme service, avec constructor injection du  `DoctrineORMEventStore` 
+**créer l' `interface IAggregateRepository` et son implémentation abstraite `AggregateRepository` qui sera déclaré comme service, avec constructor injection du  `DoctrineORMEventStore`**
 
     interface IAggregateRepository
     {
-      public function commit(IDomainEvents $events);
-      public function getAggregateHistoryFor(IdentifiesAggregate $id);
+      public function add(IDomainEvents $events);
+      
+      //@return IAggregateRoot
+      public function get(IdentifiesAggregate $id);
     }
 
+**Attention:**
+La méthode `public function get(IdentifiesAggregate $id)` appelle en réalité la méthode `public static function reconstituteFrom(AggregateHistory $history)` de l'aggrégat avant de le retourner.
+
+Cette fonction de l'`abstract AggregateRoot`, que je vous ai fourni lors de la création du POC, doit donc être modifiée pour d'abord instancier l'aggrégat avant d'effectuer les `apply($event)`.
+
+Par ailleurs, il faudra également modifier la méthode `apply($event)` de ce meme `abstract AggregateRoot` pour faire ne sorte qu'il skip les évènements pour lesquels il n'existe pas de méthode apply(). On pourra par exemple utiliser method_exists à partir d'une reflexion class.
+
+> Il y a un Repository concret par type d'aggrégat. 
+
+> Nous aurons donc, par exemple, `EmployeeRepository extends AggregateRepository`
