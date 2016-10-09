@@ -19,8 +19,9 @@ les fonctions `generate()` et `fromString` s'appuieront sur `Uuid::uuid4()` de [
 
 Je vous recommande chaudement de lire [*la doc UuidFactoryInterface de ramsey/uuid*](http://docs.benramsey.com/ramsey-uuid/3.0/class-Ramsey.Uuid.UuidFactoryInterface.html)
 
-> Tous les aggregats disposeront d'un valueObjet qui étendra l'implémentation abstraite de `AggregateRootId`.
+> Tous les aggregats disposeront d'un *valueObject* qui implémentera concrètement l'implémentation abstraite de `AggregateRootId`.
 > Ex. `ÈmployeeId extends AggregateRootId`
+> Toutefois, hormi étendre l'implémentation abstraite, ces classes seront probablement vides, leur seul intérêt étant de typeHinté les Id.
 
 [**Plus d'infos avec exemples ici**](http://buttercup-php.github.io/protects/01-IdentifiesAggregate.html)
 [*A lire également, la doc UuidFactoryInterface de ramsey/uuid*](http://docs.benramsey.com/ramsey-uuid/3.0/class-Ramsey.Uuid.UuidFactoryInterface.html)
