@@ -1,0 +1,1 @@
+* [Alterxtn\core](https://github.com/AlterEtGo/AlterXtn/wiki/Alterxtn%5CCore)
