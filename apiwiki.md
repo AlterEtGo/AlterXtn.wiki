@@ -1,7 +1,7 @@
 * [**Alterxtn\Core**](https://github.com/AlterEtGo/AlterXtn/wiki/Alterxtn%5CCore)
  * **namespace :** `Alterxtn\Core`
  * **responsability :** la mécanique globale CQRS+ES
-* [**Alterxtn\feescharging**]() :
+* [**Alterxtn\Feescharging**]() :
   * **namespace :** `Alterxtn\Operations\RevenueMangement\FeesCharging`
  * **responsability :** facturation des projets honoraires
 * [**Alterxtn\RessourcesCatalog**]() :
