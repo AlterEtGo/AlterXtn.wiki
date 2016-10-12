@@ -4,7 +4,7 @@
 * [**Alterxtn\feescharging**]() :
   * **namespace :** `Alterxtn\Operations\RevenueMangement\FeesCharging`
  * **responsability :** facturation des projets honoraires
-* **[Alterxtn\RessourcesCatalog**]() :
+* [**Alterxtn\RessourcesCatalog**]() :
   * **namespace :** `Alterxtn\Operations\Catalogs\RessourcesCatalog`
  * **responsability :** gestion des ressources disponibles sur projet honoraire
 * [**Alterxtn\ContractCatalog**]() :
