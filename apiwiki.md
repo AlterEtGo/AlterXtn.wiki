@@ -1,5 +1,5 @@
 * [Alterxtn\Core](https://github.com/AlterEtGo/AlterXtn/wiki/Alterxtn%5CCore)
-  * namespace : `Alterxtn\Core`
+ * namespace : `Alterxtn\Core`
 * [Alterxtn\feescharging]() :
   * namespace : `Alterxtn\Operations\RevenueMangement\FeesCharging`
 * [Alterxtn\RessourcesCatalog]() :
