@@ -7,7 +7,7 @@
   * comme dans l'exemple du cookbook symfony, les credentials seront transmis dans les HTTPHeaders et non comme paramètres de l'URL
   * nous implémenterons donc notre propre Guard avec du HMAC : 
     * à ce sujet je vous recommande chaudement la lecture de [cet article traitant de HMAC](http://restcookbook.com/Basics/loggingin/) (sans tenir compte des parties OAuth et OAuth2). A noter toutefois que nous n'utiliserons pas de timestamp dans le digest, le nonce devant suffir à nous prévenir des replay attacks.
-* **[Compléter Alterxn\Core](https://github.com/AlterEtGo/AlterXtn/wiki/Finaliser-Alterxtn%5CCore) avec notamment la mise en place du mécanisme de persistance du Write Model.**
+* **[Compléter Alterxn\Core](https://github.com/AlterEtGo/AlterXtn/wiki/Alterxtn%5CCore) avec notamment la mise en place du mécanisme de persistance du Write Model.**
   * Tester sur le POC en vérifiant que l'erreur est bien déclenchée si on cherche à initialiser le système 2 fois (il faudra donc utiliser la méthode `ReconstituteFromHistory()`).
 
 ## Côté UI :
