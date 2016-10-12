@@ -1,3 +1,5 @@
+## L'API est composée des autonomous components suivants :
+
 * [**Alterxtn\Core**](https://github.com/AlterEtGo/AlterXtn/wiki/Alterxtn%5CCore)
  * **namespace :** `Alterxtn\Core`
  * **responsability :** la mécanique globale CQRS+ES
