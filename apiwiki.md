@@ -1,14 +1,14 @@
 ## L'API est composée des [autonomous components](https://github.com/AlterEtGo/AlterXtn/wiki/D%C3%A9finitions-et-sp%C3%A9cifications#autonomous-components) suivants :
 
 * [**Alterxtn\Core**](https://github.com/AlterEtGo/AlterXtn/wiki/Alterxtn%5CCore)
- * **namespace :** `Alterxtn\Core`
+ * **namespace :** `Alterxtn\Core\CoreComponent`
  * **responsability :** la mécanique globale CQRS+ES
-* [**Alterxtn\FeesCharging**]() :
-  * **namespace :** `Alterxtn\Operations\RevenueMangement\FeesCharging`
+* [**Alterxtn\FeesChargingComponent**]() :
+  * **namespace :** `Alterxtn\Operations\RevenueMangement\FeesCharging\FeesChargingComponent`
  * **responsability :** facturation des projets honoraires
-* [**Alterxtn\RessourcesCatalog**]() :
-  * **namespace :** `Alterxtn\Operations\Catalogs\RessourcesCatalog`
+* [**Alterxtn\RessourcesCatalogComponent**]() :
+  * **namespace :** `Alterxtn\Operations\Catalogs\RessourcesCatalog\RessourceCatalogComponent`
  * **responsability :** gestion des ressources disponibles sur projet honoraire
-* [**Alterxtn\ContractCatalog**]() :
-  * **namespace :** `Alterxtn\Operations\Catalogs\ContractsCatalog`
+* [**Alterxtn\ContractCatalogComponent**]() :
+  * **namespace :** `Alterxtn\Operations\Catalogs\ContractsCatalog\ContractsCatalogComponent`
  * **responsability :** gestion des informations verbeuses d'un contrat
