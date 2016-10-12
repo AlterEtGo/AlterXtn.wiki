@@ -3,12 +3,12 @@
 * [**Alterxtn\Core**](https://github.com/AlterEtGo/AlterXtn/wiki/Alterxtn%5CCore)
  * **namespace :** `Alterxtn\Core\CoreComponent`
  * **responsability :** la mécanique globale CQRS+ES
-* [**Alterxtn\FeesChargingComponent**]() :
+* [**Alterxtn\FeesChargingComponent**](https://github.com/AlterEtGo/AlterXtn/wiki/FeesChargingComponent) :
   * **namespace :** `Alterxtn\Operations\RevenueMangement\FeesCharging\FeesChargingComponent`
  * **responsability :** facturation des projets honoraires
-* [**Alterxtn\RessourcesCatalogComponent**]() :
+* [**Alterxtn\RessourcesCatalogComponent**](https://github.com/AlterEtGo/AlterXtn/wiki/RessourcesCatalogComponent) :
   * **namespace :** `Alterxtn\Operations\Catalogs\RessourcesCatalog\RessourceCatalogComponent`
  * **responsability :** gestion des ressources disponibles sur projet honoraire
-* [**Alterxtn\ContractCatalogComponent**]() :
+* [**Alterxtn\ContractCatalogComponent**](https://github.com/AlterEtGo/AlterXtn/wiki/ContractCatalogComponent) :
   * **namespace :** `Alterxtn\Operations\Catalogs\ContractsCatalog\ContractsCatalogComponent`
  * **responsability :** gestion des informations verbeuses d'un contrat
