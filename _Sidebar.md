@@ -2,3 +2,4 @@
 * [Planning des sprints](https://github.com/AlterEtGo/AlterXtn/wiki/Sprints)
 * [API wiki](https://github.com/AlterEtGo/AlterXtn/wiki/apiwiki)
 * [UI wiki](https://github.com/AlterEtGo/AlterXtn/wiki/uiwiki)
+* [BusinessUnitsManagement](https://github.com/AlterEtGo/AlterXtn/wiki/BusinessUnitsManagement)
