@@ -1,5 +1,11 @@
 [aggregates]()
 
-  |- [events]()
+  |--- [events]()
 
-[events]
+  |--- [entities]()
+
+  |--- []()
+
+  |--- []()
+
+commanding
